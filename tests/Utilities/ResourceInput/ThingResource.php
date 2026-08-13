@@ -5,6 +5,7 @@ namespace Intermax\LaravelOpenApi\Tests\Utilities\ResourceInput;
 use Illuminate\Http\Request;
 use Illuminate\Http\Resources\Json\JsonResource;
 use Illuminate\Support\Carbon;
+use Intermax\LaravelOpenApi\Generator\ResourceInput;
 use Intermax\LaravelOpenApi\Generator\Values\BooleanValue;
 use Intermax\LaravelOpenApi\Generator\Values\DateTimeValue;
 use Intermax\LaravelOpenApi\Generator\Values\IntegerValue;
@@ -12,7 +13,7 @@ use Intermax\LaravelOpenApi\Generator\Values\NumberValue;
 use Intermax\LaravelOpenApi\Generator\Values\StringValue;
 
 /**
- * @property \Intermax\LaravelOpenApi\Generator\ResourceInput $resource
+ * @property ResourceInput $resource
  */
 class ThingResource extends JsonResource
 {

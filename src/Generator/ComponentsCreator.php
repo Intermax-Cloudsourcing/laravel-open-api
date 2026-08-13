@@ -13,6 +13,7 @@ use Illuminate\Support\Str;
 use ReflectionClass;
 use ReflectionException;
 use ReflectionMethod;
+use ReflectionNamedType;
 use Throwable;
 
 class ComponentsCreator
@@ -139,7 +140,9 @@ class ComponentsCreator
         $reflectionClass = new ReflectionClass($entity);
 
         foreach ($reflectionClass->getMethods(ReflectionMethod::IS_PUBLIC) as $method) {
-            if ($method->hasReturnType() && Str::contains($method->getReturnType()->getName(), [
+            $returnType = $method->getReturnType();
+
+            if ($returnType instanceof ReflectionNamedType && Str::contains($returnType->getName(), [
                 'HasMany',
                 'BelongsTo',
                 'BelongsToMany',

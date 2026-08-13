@@ -13,12 +13,6 @@ parameters:
 			path: src/Generator/Attributes/Attribute.php
 
 		-
-			message: '#^Cannot call method getName\(\) on ReflectionType\|null\.$#'
-			identifier: method.nonObject
-			count: 1
-			path: src/Generator/ComponentsCreator.php
-
-		-
 			message: '#^Function factory not found\.$#'
 			identifier: function.notFound
 			count: 2
