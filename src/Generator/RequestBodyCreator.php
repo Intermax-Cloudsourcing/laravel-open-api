@@ -164,7 +164,7 @@ class RequestBodyCreator
         assert(method_exists($request, 'rules'));
 
         return array_filter(
-            array: $this->app->call($request->rules(...)), // @phpstan-ignore-line
+            array: $this->app->call($request->rules(...)),
             callback: fn ($name) => ! in_array($name, $queryParameters),
             mode: ARRAY_FILTER_USE_KEY
         );
